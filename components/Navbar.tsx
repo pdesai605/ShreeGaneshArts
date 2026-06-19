@@ -41,7 +41,7 @@ export default function Navbar() {
     <>
       <nav className="site-nav">
         <a href="#" className="site-nav__logo" data-cursor="link">
-          SGA
+          Shree Ganesh Arts
         </a>
 
         <div className="site-nav__links site-nav__links--desktop">
